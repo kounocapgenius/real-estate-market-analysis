@@ -1,0 +1,7 @@
+{
+  "name": "real-estate-sql-checks",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "test": "node check-sql.cjs" },
+  "devDependencies": { "@electric-sql/pglite": "0.6.1" }
+}
